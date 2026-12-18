@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivid Diary</title>
+<meta name="description" content="Vivid Diary is a workflow helper built in Rust that keeps a list of Task Tracker in a Markdown Ledger file and finds them with Tag Filter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests.">
+<style>
+:root { color-scheme: light dark; --accent: #2563eb; }
+body { margin: 0; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; background: Canvas; color: CanvasText; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 18px 80px; }
+h1 { font-size: 2.2rem; margin: 0 0 .4em; }
+h2 { margin-top: 2em; padding-bottom: .2em; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+a { color: var(--accent); }
+code { font: .9em ui-monospace, Menlo, Consolas, monospace; background: color-mix(in srgb, currentColor 10%, transparent); padding: .1em .35em; border-radius: 4px; }
+pre { background: color-mix(in srgb, currentColor 8%, transparent); padding: 14px; border-radius: 8px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 6px 10px; border: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Vivid Diary</h1>
+<p>Vivid Diary is a workflow helper built in Rust that keeps a list of Task Tracker in a Markdown Ledger file and finds them with Tag Filter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests.</p>
+<p><strong>Works on:</strong> Windows, macOS and Linux. <strong>Edition:</strong> Python, native desktop window (tkinter).</p>
+<h2>What it does</h2>
+<table>
+<tr><th>Part</th><th>Choice</th><th>What it does</th></tr>
+<tr><td>Keeps</td><td>Task Tracker</td><td>Prioritized actionable items</td></tr>
+<tr><td>Saves as</td><td>Markdown Ledger</td><td>Plain-text Markdown table file</td></tr>
+<tr><td>Search</td><td>Tag Filter</td><td>Filter records by tag</td></tr>
+<tr><td>Look</td><td>Monospace</td><td>Everything in a typewriter face</td></tr>
+<tr><td>Theme</td><td>Slate Clean</td><td>Accent colour #4283F8</td></tr>
+</table>
+<h2>Use</h2>
+<p>You need <a href="https://www.python.org/downloads/">Python</a> 3.9 or newer with tkinter, which is included in the standard installers for Windows and macOS. On Linux install it with <code>sudo apt install python3-tk</code>. Nothing else is needed. In this folder:</p>
+<pre><code>python3 main.py</code></pre>
+<p>A window opens. Type an entry, press Add, and use the search box to find entries again. Your data is saved in a folder named <code>.vivid-diary</code> in your home folder; use <code>--data FOLDER</code> to change it.</p>
+<p>For the terminal:</p>
+<pre><code>python3 main.py add &quot;my first entry&quot; --tag demo
+python3 main.py list
+python3 main.py remove 1</code></pre>
+<p>Run <code>python3 main.py --help</code> for every option.</p>
+<h2>Development</h2>
+<pre><code>python3 -m unittest discover -s tests
+python3 main.py --smoke</code></pre>
+<h2>License</h2>
+<p>MIT, see <a href="../LICENSE">LICENSE</a>.</p>
+</main>
+</body>
+</html>
